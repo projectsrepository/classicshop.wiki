@@ -7,7 +7,7 @@ As previously mentioned, if all goes well the following page will pop up. It mea
 
 
 ***
-Finally, and in case there were already registered clients in the database, and we wanted to update an existing client’s address, we would click on the update account button, which then would send us to the account.php page. There, we must type our client’s email and then type a new address. In this page, as in the registration and delete orders page, all inputs are inserted using SQL prepared statement and all is sanitized, filtered and validated. 
+Finally, and in case there were already registered clients in the database, and we wanted to update an existing client’s address, we would click on the update account button in the top left corner of the registration page, which then would send us to the account.php page. There, we must type our client’s email and then type a new address. In this page, as in the registration and delete orders page, all inputs are inserted using SQL prepared statement and all is sanitized, filtered and validated. 
 
 ***
 
