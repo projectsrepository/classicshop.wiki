@@ -17,5 +17,5 @@ _**Image of the update form found in account.php**_
 
 ***
 
-And that is pretty much it. There are other features in this project like a contact form in the contact page which is also validated with a JavaScript function and with “HTML 5 required” but this should be ignored since we cannot send messages with azure (or so I have understood). There is also a clock and a radio that will pop up when clicked but these are included to show skills and to practice. These are cool things to try but not part of the project.
+And that is pretty much it. There are other features in this project like a contact form in the contact page which is also validated with a JavaScript function and with “HTML 5 required” but this should be ignored since we cannot set up Email accounts in Azure (or so I have been told). There is also a clock and a radio that will pop up when clicked but these are included to show skills and to practice. These are cool things to try but not part of the project.
 I hope you all have a pleasant experience when using this app.
