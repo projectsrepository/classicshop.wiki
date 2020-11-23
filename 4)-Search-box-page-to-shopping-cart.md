@@ -9,7 +9,7 @@ Once we want to proceed to the shopping cart, we must click in the shopping cart
 
 
 
-Once we are in the shopping cart, we can remove any item we do not want, or chose the number of records we want to purchase (a max of 5 items is set). After this, we can either proceed to checkout, where we will fill a registration form or delete orders by clicking the delete orders button. However, we cannot delete anything since the orders and client tables will be empty the first time a user will install this app. We will use this option only when we have some data already placed in those tables. Therefore, if it is the first time, we use this web app, we need to add data first in the checkout page, consequently we need to go there first. 
+Once we are in the shopping cart, we can remove any item we do not want, or chose the number of records we want to purchase (a max of 5 items is set). After this, we can either proceed to checkout, where we will fill a registration form or delete orders by clicking the delete orders button. However, we cannot delete anything since the orders and client tables will be empty the first time a user will install this app. We will use this option only when we have some data already placed in those tables. Therefore, if it is the first time we use this web app, we need to add data first in the checkout page, consequently we need to go there first. 
 
 
 
