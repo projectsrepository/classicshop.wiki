@@ -2,4 +2,5 @@ The basic idea of this project was to design a classical music web shop in which
 
 
 ***
-
+## Diagram/tables describing the relational model
+![Untitled Diagram](https://user-images.githubusercontent.com/74259862/99982557-66ade380-2db3-11eb-8b74-c7bbac523eb7.png)
