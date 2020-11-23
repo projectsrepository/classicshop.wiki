@@ -1,0 +1,5 @@
+The deployment instructions are not very hard to follow. To my evaluators, I would suggest that when trying to host this app on your own MySQL (if that is what you need to do), it would be better to host it in your localdb database to guarantee it works instead of creating a new DB. Hosting somewhere else may or may not work because of the database connection specifications from azure. Just a suggestion.
+
+When installing the tables in the database, if that is what you need to do, install first the tables Orders, Period and Artist. After these are installed, you can go ahead and install Albums and Client tables. This way, there will not reject it because of Foreign and Primary keys issues. Likewise, install first the SQL scripts that install some test data, which are Period and Artist.
+
+Other than the points I previously mentioned, there should be no problem for anyone either visiting the app or installing it in their own database using the files from GitHub. Feel free to let me know if there are any issues or ask for my help if there are any.
